@@ -1,13 +1,16 @@
+main h1 {
+	text-align: center;
+}
 
-
-button{
-    margin: 5px;
-    padding: 10px 20px;
-    border-radius: 10px;
+button {
 	background-color: #1D292A;
-    cursor: pointer;
-    font-weight: bold;
-    color: white;
+	color: #ffffff;
+	border: none;
+	border-radius: 20px;
+	padding: 10px 25px;
+	margin-right: 10px;
+	cursor: pointer;
+	transition: background-color 0.3s;
 }
 
 button:hover{
@@ -25,4 +28,22 @@ button:active {
 	background-color: #70664F;
     border-radius: 20px;
     text-align: center;
+}
+
+section {
+	text-align: center;
+	background: #56787B;
+	border: none;
+	border-radius: 20px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+	padding: 15px 25px 20px;
+	margin-bottom: 20px;
+	min-width: 0; 
+	font-size: 20px;
+
+	/* fieldset dentro de otro fieldset:*/
+	section {
+		background: #6a8f93;
+		margin: 15px 0px 0px;
+	}
 }
